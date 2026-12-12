@@ -1869,15 +1869,15 @@ dependencies = [
 
 [[package]]
 name = "synthie"
-version = "0.10.1"
+version = "0.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4ceaa2787cd5af2e881b879c74f572d3ba5242331bafdec0a53707070c6108c6"
+checksum = "11b862753df7847eb9c02cf676c46848cde6941d881c2737860cea65031b4a5f"
 
 [[package]]
 name = "synthie-trombone"
-version = "0.2.0"
+version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "337ef1b9f0c02208ee10687694edfa0854ad6cc0b18cbd891d11ca108268c02a"
+checksum = "f976a16b079404417cf1e4e576de2907f460b08fb989f0f7807d545a6a24403c"
 
 [[package]]
 name = "termina"
